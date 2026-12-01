@@ -12,6 +12,13 @@ report afterwards.
 It is built for organizations such as care homes, clinics and workplaces: several people
 from the same organization sign in and share the same cameras, events and settings.
 
+| | |
+|---|---|
+| **Developed by** | Group 1: Yonathan Fernando Londono Torrijos, Francis Neil Moral and Berkin Ozturk |
+| **Advisor** | Dr. Magdalene Thomas |
+| **Course** | INFO-6156 Capstone Project · AIM1 · Fall 2026 · Fanshawe College |
+| **Showcase** | [Fanshawe AI-gnite Fall 2026](https://www.eventbrite.ca/e/ai-gnite-fall-2026-tickets-2005221159467) · Friday, December 4, 2026 · 10 to 11 AM · Canada Life Village Square (F1027/F1029), Innovation Village, F building, first floor, Red Zone, Fanshawe College, London, ON |
+
 This page has two parts:
 
 - **[Part 1 — For users](#part-1--for-users)**: what FallGuard does and how to use it. No
