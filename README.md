@@ -71,6 +71,7 @@ Sources: [Occupiers' Liability Act](https://www.ontario.ca/laws/statute/90o02) Â
 | **Members & Roles** | Invite your team and decide what each person is allowed to do. |
 | **Cameras** | Add, rename, pause or remove cameras and choose the order they appear in. |
 | **Detection Settings** | Fine-tune how the fall detector works (most people never need to change these). |
+| **Documentation** | Read the Deployment and Operator Guide, the Technical Documentation and the Project Vision inside the app, always in the version of the release you're using. |
 
 ## Getting started
 
@@ -592,6 +593,7 @@ before the first paint in `index.html`.
 | Document | Covers |
 |---|---|
 | [GETTING_STARTED.md](GETTING_STARTED.md) | Installing and running on Windows or Mac |
+| [docs/](docs/) | The project documents (Word). Every frontend build converts them to HTML for the in-app Documentation page (`fallguard-frontend/scripts/build-docs.mjs`): replace a file there and the next deploy shows the new version |
 | [DOCKER.md](DOCKER.md) | Services, ports, Linux / WSL, day-to-day commands |
 | [backend-module/api/README.md](backend-module/api/README.md) | API routes and backend internals |
 | [backend-module/db/README.md](backend-module/db/README.md) | Database schema |

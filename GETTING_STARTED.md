@@ -61,7 +61,6 @@ while Docker is building).
 cd $HOME
 git clone https://github.com/fnmoral/capstone-xcelerate-aiml-computer-vision.git
 cd capstone-xcelerate-aiml-computer-vision
-git checkout US_ml_module
 ```
 
 ### Mac (Terminal)
@@ -69,13 +68,9 @@ git checkout US_ml_module
 cd ~
 git clone https://github.com/fnmoral/capstone-xcelerate-aiml-computer-vision.git
 cd capstone-xcelerate-aiml-computer-vision
-git checkout US_ml_module
 ```
 
-> `US_ml_module` is the branch with the working platform. Skip `git checkout` once it is
-> merged into `main`.
-
-If GitHub asks you to sign in, sign in with your GitHub account (you need access to the repo).
+This gives you `main`, the latest release.
 
 ---
 
@@ -146,19 +141,35 @@ Wait until it finishes (10–20 minutes the first time). Then check:
 ```
 docker compose ps
 ```
-You should see about 7 services, all **Up** (`db`, `stream-hub` and `api` also say **healthy**).
+Every service should say **Up** (`db`, `stream-hub` and `api` also say **healthy**).
 
 ---
 
-## Step 5. Open the app
+## Step 5. Open the app and create your organization
 
-Open these in your browser:
+1. Open **http://localhost:3000** and click **Create an organization**. Fill in the organization
+   name, your name, your email and a password (at least 10 characters, with letters and a number
+   or symbol).
 
-1. **FallGuard app**: http://localhost:3000
-   Go to **Settings**: every service should say **Running**.
+   > **The first person to sign up takes over this installation**: its cameras and (in dev) the
+   > sample data. Anyone who signs up later gets a new, empty organization. On a shared
+   > installation, ask its admin for an invitation instead.
+
+2. **Verify your email.** Your computer has no email server yet, so the verification email is
+   written to the log instead of being sent. Copy the link from:
+   ```
+   docker compose logs api | grep -A3 "email:log"
+   ```
+   (On Windows PowerShell: `docker compose logs api | Select-String -Context 0,3 "email:log"`.)
+   To skip this step on your own computer, add `REQUIRE_EMAIL_VERIFICATION=false` to `.env` and
+   run `docker compose up -d api`.
+3. Sign in. Go to **Settings → System status**: every service should say **Running**.
    In dev you see sample cameras and a week of sample fall events already.
-2. **Gateway**: http://localhost:8080
-3. **Detector viewer**: http://localhost:8000 (shows video once a camera is added; step 6)
+
+Two more pages, for checking and debugging:
+
+- **Gateway**: http://localhost:8080 (camera connections)
+- **Detector viewer**: http://localhost:8000 (raw detector video, once a camera is added; step 6)
 
 ---
 
@@ -190,7 +201,7 @@ python3 -m venv .venv
 
 Windows:
 ```powershell
-.venv\Scripts\python ml-service\tools\publish_webcam.py
+.venv\Scripts\python ml-service\setup_and_tools\fake_cameras\publish_webcam.py
 ```
 Mac:
 ```bash
