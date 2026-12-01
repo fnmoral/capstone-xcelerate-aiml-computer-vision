@@ -8,4 +8,6 @@ export const env = {
   wsUrl: import.meta.env.VITE_WS_URL ?? "ws://localhost:8000/ws",
   // MAJOR.MINOR.PATCH, worked out from package.json and git at build time (vite.config.ts).
   appVersion: import.meta.env.VITE_APP_VERSION ?? "1.0.0",
+  // The project's public source code, linked from the Documentation page.
+  repoUrl: import.meta.env.VITE_REPO_URL ?? "https://github.com/fnmoral/capstone-xcelerate-aiml-computer-vision",
 };
