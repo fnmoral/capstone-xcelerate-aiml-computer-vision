@@ -3,6 +3,9 @@
 *
 !.git
 !fallguard-frontend
+!docs
+docs/~$*
+fallguard-frontend/public/docs-content
 fallguard-frontend/node_modules
 fallguard-frontend/dist
 fallguard-frontend/docs/*.png

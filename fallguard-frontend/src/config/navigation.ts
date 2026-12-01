@@ -27,6 +27,8 @@ export const NAV_ITEMS: NavItem[] = [
   { path: '/notifications', label: 'Notifications', icon: 'bell', section: 'manage', perm: ['notifications.manage'], load: () => import('../features/notifications/NotificationsPage') },
   { path: '/members', label: 'Members & Roles', icon: 'users', section: 'system', perm: ['members.view'], load: () => import('../features/members/MembersPage') },
   { path: '/settings', label: 'Settings', icon: 'gear', section: 'system', perm: [], load: () => import('../features/settings/SettingsPage') },
+  // Everyone signed in, visitors included: the project documents, read-only (scripts/build-docs.mjs).
+  { path: '/documentation', label: 'Documentation', icon: 'book', section: 'system', perm: [], load: () => import('../features/documentation/DocumentationPage') },
 ];
 
 export const SECTION_LABELS: Record<NavSection, string> = {

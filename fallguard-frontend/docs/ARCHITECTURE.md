@@ -152,6 +152,8 @@ the API refuses the action anyway, so hiding is about clarity, not security.
 | `/notifications` | Notifications | Manage |
 | `/members` | Members & Roles | System |
 | `/settings` | Settings | System |
+| `/documentation` | Documentation: the project documents, read-only (everyone signed in, visitors too) | System |
+| `/documentation/:slug` | One document, with its contents list | (from Documentation) |
 | `/incident-reports/:id` | Incident report editor and print view | (from an incident) |
 | `/account` | My account | (account menu) |
 | `*` | Not Found | |
@@ -330,6 +332,16 @@ Members & Roles (members, invite a team member and temporary access links side b
 | Fall Events (dark) | Incident (dark) | Demo visitor (view-only) |
 |---|---|---|
 | ![Dark events](screenshots/17-dark-fall-events.png) | ![Dark incident](screenshots/18-dark-incident.png) | ![Visitor](screenshots/19-demo-visitor.png) |
+
+### Documentation
+
+The Word documents in the repository's `docs/` folder, converted to HTML at every build
+(`scripts/build-docs.mjs`, served under `/docs-content/` to signed-in users only). Captured
+2026-12-01 against `vite preview` with a viewer account.
+
+| Documentation | Reading a document |
+|---|---|
+| ![Documentation](screenshots/24-documentation.png) | ![Document](screenshots/25-documentation-reader.png) |
 
 ### Phone
 
