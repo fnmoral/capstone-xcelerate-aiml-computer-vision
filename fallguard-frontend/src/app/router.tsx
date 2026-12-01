@@ -59,6 +59,7 @@ export const router = createRouter([{
         path: 'incident-reports/:id',
         ...page(() => import('../features/incident-reports/ReportEditorPage'), ['reports.view', 'incident_reports.manage']),
       },
+      { path: 'documentation/:slug', ...page(() => import('../features/documentation/DocumentPage')) },
       { path: 'account', ...page(() => import('../features/account/AccountPage')) },
       { path: 'organizations', ...page(() => import('../features/organizations/OrganizationsPage')) }, // super admins
       { path: '*', element: <NotFoundPage /> },

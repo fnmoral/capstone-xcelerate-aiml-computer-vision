@@ -9,6 +9,8 @@ WORKDIR /src/fallguard-frontend
 COPY fallguard-frontend/package.json fallguard-frontend/package-lock.json ./
 RUN npm ci --no-audit --no-fund
 COPY .git /src/.git
+# The project documents (Word), converted to HTML for the Documentation page by npm run build
+COPY docs/ /src/docs/
 COPY fallguard-frontend/ ./
 RUN npm run build
 

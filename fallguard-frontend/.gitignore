@@ -2,5 +2,8 @@ node_modules
 dist
 *.local
 
+# Generated from ../docs/*.docx by scripts/build-docs.mjs at every dev start and build
+public/docs-content/
+
 # The root .gitignore (Python template) ignores every lib/ folder; this one is source code.
 !src/lib/
