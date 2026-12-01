@@ -9,8 +9,9 @@ down**. It shows the cameras live, raises an alert within seconds of a fall, let
 respond and take notes, sends email and text messages, and helps you fill in the incident
 report afterwards.
 
-It is built for organizations such as care homes, clinics and workplaces: several people
-from the same organization sign in and share the same cameras, events and settings.
+It is built for any Ontario workplace under WSIB and OHSA: warehouses, plants, retail, campuses,
+and care and health settings. Several people from the same organization sign in and share the
+same cameras, events and settings.
 
 | | |
 |---|---|
@@ -36,7 +37,7 @@ This page has two parts:
 
 In Ontario, a fall is a legal risk as well as a safety risk:
 
-- **Visitors, customers, patients and students** can sue under the *Occupiers' Liability Act*,
+- **Visitors, customers, contractors and students** can sue under the *Occupiers' Liability Act*,
   which requires reasonable care to keep people safe on the premises.
 - **Workers** are covered by the *Occupational Health and Safety Act* (OHSA). Maximum fines are
   **$2 million** per corporation and **$1.5 million** for directors and officers. The WSIB
@@ -289,7 +290,7 @@ On the **Notifications** page:
    - **SMS**: a text message to the SMS recipients below.
 2. **Email recipients** and **SMS recipients**: add people from your team (their email or the
    mobile number in their account) or type any address or number. Each person has their own
-   boxes for Medium, High and Critical, so the night nurse can get everything while the manager
+   boxes for Medium, High and Critical, so the night-shift supervisor can get everything while the manager
    only gets critical falls. Mobile numbers use the international format, e.g. `+14165550123`.
 3. **Follow-up updates** (optional): also tell the same people when
    - the person got back up,
@@ -349,7 +350,7 @@ report**, and choose a form:
 | **WSIB Form 7** (Ontario) | A worker hurt at work who needed health care, lost time or was on modified work | Within 3 business days of learning about it |
 | **OHSA notice** (Ontario Ministry of Labour) | A critical injury or death (s.51), or an injury that stops a worker from doing their usual work (s.52) | s.51: phone immediately, written report within 48 hours. s.52: within 4 days |
 | **OSHA 301** (United States) | A recordable work injury; also produces the OSHA 300 Log entry | Within 7 days |
-| **Internal report** | Any fall, including residents, patients and visitors: what happened, the cause, and what you'll change | As your policy requires |
+| **Internal report** | Any fall, including staff, contractors and visitors: what happened, the cause, and what you'll change | As your policy requires |
 
 **What FallGuard fills in for you** (marked "Auto-filled"): the date and time, where it happened
 (location, zone, camera), how long the person was down, who acknowledged and resolved the alert
