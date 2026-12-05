@@ -222,3 +222,6 @@ PRESENTATION_PROMPT.md
 
 # Documentation to-do list 
 Document Changes Needed.md
+
+# Local backups of the Azure server (database dumps, videos): never commit
+backups/
